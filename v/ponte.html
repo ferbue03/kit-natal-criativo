@@ -1,0 +1,5 @@
+<!DOCTYPE html><html><body><p id="s">carregando...</p><script>
+(async()=>{const q=new URLSearchParams(location.search);const f=q.get('f')||'kit-natal-narrado.mp4';
+const r=await fetch(f+'?v='+Date.now(),{cache:'no-store'});const b=await r.blob();
+window.opener.postMessage({tipo:'ponte-video',nome:f,blob:b},'*');document.getElementById('s').textContent='enviado '+b.size;})();
+</script></body></html>
