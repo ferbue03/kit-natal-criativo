@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit Natal Criativo · atividades para imprimir</title>
+<meta name="description" content="Atividades de Natal e de férias para imprimir: colorir, labirinto, caça-palavras, moldes de enfeites, bingo e jogo da memória. Para crianças de 4 a 8 anos.">
+<meta property="og:title" content="Kit Natal Criativo · atividades para imprimir">
+<meta property="og:description" content="Semana do Natal longe da tela. A partir de R$10, PDF na hora.">
+<meta property="og:image" content="img/capa-completo.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- PIXEL: colar aqui o pixel/Nexofy antes de publicar -->
+<style>
+:root{--azul:#1D6FD8;--verm:#D62839;--verde:#1E8E5A;--lima:#C8F25A;--tinta:#1d1d1f;--cinza:#5f6168;--fundo:#FAFAFB}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--tinta);background:var(--fundo);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;z-index:-1;border-radius:50%;filter:blur(90px);opacity:.45;pointer-events:none}
+body:before{width:420px;height:420px;background:#bcd6ff;right:-140px;top:-80px}
+body:after{width:420px;height:420px;background:#e2fbb0;left:-160px;bottom:-60px}
+img{max-width:100%;display:block}
+.w{max-width:640px;margin:0 auto;padding:0 20px}
+section{padding:48px 0}
+.top{background:var(--verm);color:#fff;text-align:center;font-size:14px;font-weight:600;padding:9px 12px}
+.hero{text-align:center;padding-top:34px;padding-bottom:20px}
+.hero h1{font-size:clamp(32px,8.6vw,52px);line-height:1.04;font-weight:800;letter-spacing:-.03em}
+mark{background:var(--lima);color:inherit;padding:0 .18em;border-radius:.18em}
+.hero p{font-size:18px;color:var(--cinza);margin:16px auto 0;max-width:500px}
+.hero img{margin:24px auto 0;border-radius:22px;box-shadow:0 18px 40px rgba(20,30,60,.12)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
+.chip{background:#fff;border-radius:40px;padding:6px 14px;font-size:14px;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.btn{display:block;width:100%;text-align:center;background:var(--verde);color:#fff;font-weight:800;font-size:19px;text-decoration:none;padding:17px 20px;border-radius:16px;border:0;cursor:pointer;font-family:inherit;box-shadow:0 10px 24px rgba(30,142,90,.3)}
+.btn.sec{background:#fff;color:var(--tinta);border:2px solid #dcdde2;box-shadow:none;font-size:17px}
+.cta{margin-top:22px}
+h2{font-size:clamp(26px,6.6vw,36px);line-height:1.1;font-weight:800;letter-spacing:-.02em;margin-bottom:14px}
+.passo{display:flex;gap:14px;align-items:flex-start;margin:16px 0}
+.n{flex:0 0 46px;height:46px;border-radius:13px;background:var(--azul);color:#fff;font-weight:800;font-size:24px;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 18px rgba(29,111,216,.3)}
+.passo b{display:block;font-size:18px}
+.passo span{color:var(--cinza)}
+.gal img{border-radius:20px;margin:14px 0;box-shadow:0 14px 30px rgba(20,30,60,.1)}
+.planos{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:stretch}
+@media(max-width:560px){.planos{grid-template-columns:1fr}}
+.plano{background:#fff;border-radius:22px;padding:24px 20px;box-shadow:0 10px 30px rgba(20,30,60,.08);display:flex;flex-direction:column;border:3px solid transparent;position:relative}
+.plano.top1{border-color:#2fbf71}
+.selo{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:#2fbf71;color:#fff;font-size:12px;font-weight:800;letter-spacing:.06em;padding:5px 14px;border-radius:20px;white-space:nowrap}
+.plano h3{font-size:24px;font-weight:800;text-align:center}
+.plano .sub{text-align:center;color:var(--cinza);font-size:14px}
+.preco{text-align:center;font-size:44px;font-weight:800;margin:10px 0 4px;letter-spacing:-.02em}
+.top1 .preco{color:var(--verde)}
+.de{text-align:center;color:#9a9ba2;font-size:14px;text-decoration:line-through}
+.plano ul{list-style:none;margin:14px 0 18px;font-size:15px;flex:1}
+.plano li{padding:5px 0 5px 26px;position:relative}
+.plano li:before{content:"✓";position:absolute;left:0;color:var(--verde);font-weight:800}
+.plano li.nao{color:#a8a9b0}
+.plano li.nao:before{content:"✕";color:#c9cad0}
+.gar{display:flex;gap:16px;align-items:center;background:#fff;border-radius:20px;padding:20px;box-shadow:0 8px 24px rgba(20,30,60,.06)}
+.gar div:first-child{font-size:44px}
+details{background:#fff;border-radius:16px;padding:16px 18px;margin:10px 0;box-shadow:0 4px 14px rgba(0,0,0,.04)}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--cinza);margin-top:8px}
+footer{text-align:center;font-size:13px;color:#9a9ba2;padding:30px 20px 90px}
+/* pop-up */
+.pop{position:fixed;inset:0;background:rgba(15,18,30,.55);display:none;align-items:center;justify-content:center;padding:18px;z-index:50}
+.pop.on{display:flex}
+.box{background:#FFFBEA;border:3px solid #F2C94C;border-radius:24px;max-width:420px;width:100%;padding:26px 22px;text-align:center;animation:sobe .35s ease}
+@keyframes sobe{from{transform:translateY(30px) scale(.96);opacity:0}to{transform:none;opacity:1}}
+.box .em{font-size:46px}
+.box h3{font-size:26px;font-weight:800;margin:4px 0}
+.box p{color:#4b4c52}
+.box .por{font-size:40px;font-weight:800;color:var(--verde);margin:8px 0 2px}
+.box .btn{margin-top:12px}
+.box .nao{display:block;margin-top:12px;color:#8a8b92;font-size:14px;text-decoration:underline;background:none;border:0;cursor:pointer;font-family:inherit;width:100%}
+.fixo{position:fixed;left:0;right:0;bottom:0;padding:10px 16px;background:rgba(250,250,251,.92);backdrop-filter:blur(8px);border-top:1px solid #eee;z-index:20}
+</style>
+</head>
+<body>
+<div class="top">🎄 Falta uma semana pro Natal · PDF na hora no seu e-mail</div>
+
+<header class="hero w">
+  <h1>Semana do Natal <mark>longe da tela</mark></h1>
+  <p>Atividades de Natal para imprimir em casa: colorir, labirinto, caça-palavras, carta ao Papai Noel e muito mais. Para crianças de 4 a 8 anos.</p>
+  <img src="img/capa-completo.png" alt="Páginas do Kit Natal + Férias Criativas">
+  <div class="chips"><span class="chip">🖨️ imprime em A4</span><span class="chip">📩 PDF na hora</span><span class="chip">✂️ moldes e jogos</span><span class="chip">🏖️ férias de janeiro</span></div>
+  <div class="cta"><a class="btn" href="#planos">Quero o kit</a></div>
+</header>
+
+<section class="w">
+  <h2>Como funciona</h2>
+  <div class="passo"><div class="n">1</div><div><b>Você escolhe o plano</b><span>O Simples só com o Natal, ou o Completo, que tem Natal, moldes, jogos e férias.</span></div></div>
+  <div class="passo"><div class="n">2</div><div><b>Recebe o PDF no e-mail</b><span>Na hora, logo depois do pagamento. Pix ou cartão.</span></div></div>
+  <div class="passo"><div class="n">3</div><div><b>Imprime e entrega pra criança</b><span>Imprima 2 ou 3 páginas por dia, até o Natal e durante as férias.</span></div></div>
+</section>
+
+<section class="w gal">
+  <h2>O que tem <mark>dentro</mark></h2>
+  <img src="img/dentro-natal.png" alt="Atividades de Natal">
+  <p><b>Kit Natal Criativo (26 páginas):</b> 8 desenhos para colorir, 2 labirintos, 2 caça-palavras, 2 ligue os pontos, contar, achar a sombra, completar o desenho, completar a palavra, sudoku de figuras, carta ao Papai Noel, certificado e respostas.</p>
+  <img src="img/dentro-moldes.png" alt="Moldes, cartões e jogos">
+  <p><b>Moldes e Jogos de Natal (16 páginas):</b> 10 moldes grandes de enfeites, varal com 9 mini enfeites, 4 cartões para dobrar, 12 etiquetas de presente, bingo com 4 cartelas, jogo da memória com 12 pares e a contagem regressiva de 7 dias.</p>
+  <img src="img/dentro-ferias.png" alt="Férias Criativas de Janeiro">
+  <p><b>Férias Criativas de Janeiro (23 páginas):</b> desafio dos 30 dias de férias, 8 desenhos de verão para colorir, labirintos, caça-palavras, diário de férias, 16 brincadeiras sem tela e certificado.</p>
+</section>
+
+<section class="w" id="planos">
+  <h2 style="text-align:center">Escolha o seu kit</h2>
+  <div class="planos">
+    <div class="plano top1">
+      <div class="selo">MAIS VENDIDO</div>
+      <h3>Completo</h3><div class="sub">tudo + bônus 🎁</div>
+      
+      <div class="preco">R$ 37</div>
+      <ul>
+        <li>Kit Natal Criativo (26 p.)</li>
+        <li>Moldes e Jogos de Natal (16 p.)</li>
+        <li>Férias Criativas de Janeiro (23 p.)</li>
+        <li>Bônus: contagem regressiva de 7 dias</li>
+        <li>65 páginas no total</li>
+      </ul>
+      <a class="btn" href="CHECKOUT_COMPLETO" data-plano="completo">Quero o Completo</a>
+    </div>
+    <div class="plano">
+      <h3>Simples</h3><div class="sub">o básico</div>
+      
+      <div class="preco">R$ 10</div>
+      <ul>
+        <li>Kit Natal Criativo (26 p.)</li>
+        <li class="nao">Moldes e jogos</li>
+        <li class="nao">Férias de janeiro</li>
+        <li class="nao">Bônus</li>
+      </ul>
+      <button class="btn sec" id="btnSimples">Quero o Simples</button>
+    </div>
+  </div>
+</section>
+
+<section class="w">
+  <div class="gar"><div>🛡️</div><div><b>Garantia de 7 dias</b><br><span style="color:var(--cinza)">Se não gostar, peça o reembolso pela própria plataforma de pagamento e receba o dinheiro de volta.</span></div></div>
+</section>
+
+<section class="w">
+  <h2>Dúvidas</h2>
+  <details><summary>Vou receber algo pelo correio?</summary><p>Não. É tudo digital: você recebe os PDFs no e-mail e imprime em casa ou numa papelaria.</p></details>
+  <details><summary>Para qual idade?</summary><p>De 4 a 8 anos. Os menores pintam, contam e recortam com ajuda; os maiores fazem os labirintos e caça-palavras sozinhos.</p></details>
+  <details><summary>Posso imprimir mais de uma vez?</summary><p>Pode, quantas vezes quiser, para usar em casa ou com a sua turma.</p></details>
+  <details><summary>Como pago?</summary><p>Pix ou cartão. O acesso chega no e-mail logo depois da confirmação.</p></details>
+</section>
+
+<footer>Mãozinha Criativa · todos os desenhos são originais</footer>
+<div class="fixo"><a class="btn" href="#planos">Ver os planos</a></div>
+
+<div class="pop" id="pop" role="dialog" aria-modal="true">
+  <div class="box">
+    <div class="em">🎡</div>
+    <h3>Você ganhou!</h3>
+    <p>Por só <b>+R$ 14,90</b> você leva o <b style="color:var(--verde)">Completo</b>: Natal, moldes, jogos e as férias de janeiro.</p>
+    <div class="por">R$ 24,90</div>
+    <div style="color:#8a8b92;font-size:14px">no lugar de <s>R$ 37</s></div>
+    <a class="btn" href="CHECKOUT_UPGRADE" data-plano="upgrade">Sim, quero o Completo</a>
+    <a class="nao" href="CHECKOUT_SIMPLES" data-plano="simples">Não, quero só o Simples de R$ 10</a>
+  </div>
+</div>
+
+<script>
+var pop=document.getElementById('pop');
+document.getElementById('btnSimples').onclick=function(){pop.classList.add('on')};
+pop.onclick=function(e){if(e.target===pop)pop.classList.remove('on')};
+document.querySelectorAll('[data-plano]').forEach(function(a){a.addEventListener('click',function(){if(window.fbq)fbq('track','InitiateCheckout',{content_name:a.dataset.plano})})});
+</script>
+</body>
+</html>
